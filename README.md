@@ -1,34 +1,56 @@
-### Hello World, I'm Juliana 🙋‍♀️
+# Hi, I'm Juliana Freitas 👩‍💻
 
-- 🌱 Full Stack Developer
-- 😄 Pronouns: She/Her
+🎓 PhD Student in Computer Science @ LSU  
+🔬 Empirical Software Engineering | MSR | OSS Sustainability  
+📊 Large-scale GitHub Data Mining  
+🤖 Machine Learning + LLMs for Software Repositories  
 
-### Languages and Tools:
-<img align="left" alt="Visual Studio Code" width="26px" margin-left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" margin-left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="React" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Node.js" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="python" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
-<img align="left" alt="SQL" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-<img align="left" alt="postgreSQL" width="26px" left="5px"src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" />
-<img align="left" alt="Git" left="5px" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" left="5px" width="26px" left="5px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
+I build datasets and predictive models to understand how open source projects evolve, survive, and onboard newcomers.
 
-<br />
+---
 
-----
-<details>
-  <summary> ⚡  GitHub Stats</summary>
-<a  href="https://github.com/JulianadFreitas">
-  <img  height="180em"  src="https://github-readme-stats.vercel.app/api?username=JulianadFreitas&theme=buefy&show_icons=true">
-</a>
-</details>
-<details>
-  <summary> ⚡  Most Used Languages</summary>
+## 🔍 Research Focus
 
-<a  href="https://github.com/JulianadFreitas">
-  <img  height="180em"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=JulianadFreitas&theme=buefy&layout=compact">
-</a>
-</details>
+- Pull Request & Issue Lifetime Prediction  
+- Newcomer Onboarding in Open Source  
+- OSS Project Liveness (Survival Analysis)  
+- Mining Software Repositories at scale  
+- LLM-based semantic signals for SE  
+
+---
+
+## 🚀 Featured Projects
+
+🔹 **PR & Issue Lifetime Prediction**  
+Machine learning models using repository activity, social signals, and semantic features.
+
+🔹 **OSS Survival Analysis**  
+Kaplan–Meier and Cox models to study project liveness in open-source ecosystems.
+
+🔹 **Newcomers in ROS Repositories**  
+Mining ROS packages → GitHub repositories to analyze onboarding patterns.
+
+🔹 **GitHub Data Mining Pipelines**  
+Automated extraction of commits, pull requests, issues, reviews, and comments → ML-ready datasets.
+
+---
+
+## ⚙️ Tech Stack
+
+**Data & Machine Learning**  
+Python • Pandas • NumPy • scikit-learn • Survival Analysis  
+
+**LLMs for Software Engineering**  
+Prompt-based labeling • Semantic feature extraction • Local LLM inference  
+
+**Software & Infrastructure**  
+GitHub REST & GraphQL APIs • FastAPI • Docker • PostgreSQL • Git  
+
+---
+
+## 🌎 Connect with me
+
+💼 LinkedIn: https://www.linkedin.com/in/julianasantosfreitas/  
+🎓 Google Scholar: https://scholar.google.com/citations?user=-l1zxwMAAAAJ  
+🧪 ORCID: https://orcid.org/0000-0002-8824-280X  
+🌐 https://womeninoss.com/
