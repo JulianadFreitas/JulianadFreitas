@@ -4,7 +4,6 @@
 🔬 Empirical Software Engineering | MSR | OSS Sustainability  
 📊 Large-scale GitHub Data Mining  
 🤖 Machine Learning + LLMs for Software Repositories  
----
 
 ## 🔍 Research Focus
 
